@@ -1,0 +1,141 @@
+export const CALL_DETAILS = {
+    id: "#VOX-94821",
+    contactName: "Vikram Malhotra",
+    initials: "VM",
+    statusBadge: "Lead Qualified",
+    phone: "+91 98201 44829",
+    company: "Malhotra Logistics Pvt Ltd, Mumbai",
+    timeAndDuration: "02:14 PM • 03m 42s",
+    agentAndLanguage: "Priya • Hinglish",
+    sentimentScore: "88%",
+    sentimentNote: "Positive • Eager",
+    detectedIntent: "Purchase",
+    intentSublabel: "Commercial Demo",
+    currentTimestamp: "01:24",
+    totalDuration: "03:42",
+};
+export const WAVEFORM_BARS = [
+    // AI voice segment 0 to 22s
+    { x: 0, y: 20, height: 10, speaker: "ai", opacity: 0.6 },
+    { x: 5, y: 16, height: 18, speaker: "ai" },
+    { x: 10, y: 10, height: 30, speaker: "ai" },
+    { x: 15, y: 8, height: 34, speaker: "ai" },
+    { x: 20, y: 14, height: 22, speaker: "ai" },
+    { x: 25, y: 18, height: 14, speaker: "ai" },
+    { x: 30, y: 22, height: 6, speaker: "ai", opacity: 0.5 },
+    { x: 35, y: 12, height: 26, speaker: "ai" },
+    { x: 40, y: 15, height: 20, speaker: "ai" },
+    { x: 45, y: 20, height: 10, speaker: "ai" },
+    // Customer response 23s to 50s
+    { x: 52, y: 19, height: 12, speaker: "customer" },
+    { x: 57, y: 11, height: 28, speaker: "customer" },
+    { x: 62, y: 6, height: 38, speaker: "customer" },
+    { x: 67, y: 14, height: 22, speaker: "customer" },
+    { x: 72, y: 10, height: 30, speaker: "customer" },
+    { x: 77, y: 16, height: 18, speaker: "customer" },
+    { x: 82, y: 21, height: 8, speaker: "customer", opacity: 0.4 },
+    { x: 87, y: 9, height: 32, speaker: "customer" },
+    { x: 92, y: 13, height: 24, speaker: "customer" },
+    { x: 97, y: 18, height: 14, speaker: "customer" },
+    // AI turn 2
+    { x: 105, y: 15, height: 20, speaker: "ai" },
+    { x: 110, y: 8, height: 34, speaker: "ai" },
+    { x: 115, y: 5, height: 40, speaker: "ai" },
+    { x: 120, y: 12, height: 26, speaker: "ai" },
+    { x: 125, y: 9, height: 32, speaker: "ai" },
+    { x: 130, y: 14, height: 22, speaker: "ai" },
+    { x: 135, y: 19, height: 12, speaker: "ai" },
+    // Remaining customer response
+    { x: 148, y: 17, height: 16, speaker: "customer", opacity: 0.6 },
+    { x: 153, y: 10, height: 30, speaker: "customer", opacity: 0.6 },
+    { x: 158, y: 7, height: 36, speaker: "customer", opacity: 0.6 },
+    { x: 163, y: 13, height: 24, speaker: "customer", opacity: 0.6 },
+    { x: 168, y: 21, height: 8, speaker: "customer", opacity: 0.3 },
+    { x: 173, y: 15, height: 20, speaker: "customer", opacity: 0.6 },
+    // AI Turn 3
+    { x: 180, y: 12, height: 26, speaker: "ai", opacity: 0.5 },
+    { x: 185, y: 6, height: 38, speaker: "ai", opacity: 0.5 },
+    { x: 190, y: 11, height: 28, speaker: "ai", opacity: 0.5 },
+    { x: 195, y: 16, height: 18, speaker: "ai", opacity: 0.5 },
+    { x: 200, y: 22, height: 6, speaker: "ai", opacity: 0.3 },
+    { x: 205, y: 14, height: 22, speaker: "ai", opacity: 0.5 },
+    { x: 210, y: 9, height: 32, speaker: "ai", opacity: 0.5 },
+    { x: 215, y: 18, height: 14, speaker: "ai", opacity: 0.5 },
+    // Customer closing
+    { x: 222, y: 16, height: 18, speaker: "customer", opacity: 0.5 },
+    { x: 227, y: 12, height: 26, speaker: "customer", opacity: 0.5 },
+    { x: 232, y: 20, height: 10, speaker: "customer", opacity: 0.3 },
+    // Final Priya out
+    { x: 240, y: 15, height: 20, speaker: "ai", opacity: 0.5 },
+    { x: 245, y: 11, height: 28, speaker: "ai", opacity: 0.5 },
+    { x: 250, y: 19, height: 12, speaker: "ai", opacity: 0.4 },
+];
+export const TRANSCRIPT_TURNS = [
+    {
+        id: "turn-1",
+        speaker: "ai",
+        speakerLabel: "Priya (AI Voice)",
+        timestamp: "00:03",
+        tagLabel: "HNG",
+        tagVariant: "pill-ai",
+        segments: [
+            { text: "Namaste Vikram ji! Main Priya baat kar rahi hoon " },
+            { text: "VOXORA Voice AI", highlight: "primary" },
+            {
+                text: " se. Kya aap logistics operations ke dispatch reminders discuss karne ke liye 2 minute free hain?",
+            },
+        ],
+    },
+    {
+        id: "turn-2",
+        speaker: "customer",
+        speakerLabel: "Vikram Malhotra",
+        timestamp: "00:15",
+        tagLabel: "ENG/HIN",
+        tagVariant: "pill-customer",
+        segments: [
+            {
+                text: "Haan Priya, bolo. We were actually looking for something to automate our driver check-in calls.",
+            },
+        ],
+    },
+    {
+        id: "turn-3",
+        speaker: "ai",
+        speakerLabel: "Priya (AI Voice)",
+        timestamp: "00:26",
+        tagLabel: "⚡ 280ms",
+        tagVariant: "latency",
+        segments: [
+            {
+                text: "Bilkul! Humara autonomous agent Hindi aur Hinglish dono mein driver check-ins handle karta hai without any manual dialer. Would you like a demo on ",
+            },
+            { text: "Friday at 4 PM", highlight: "secondary" },
+            { text: "?" },
+        ],
+    },
+    {
+        id: "turn-4",
+        speaker: "customer",
+        speakerLabel: "Vikram Malhotra",
+        timestamp: "00:41",
+        tagLabel: "Agreement",
+        tagVariant: "agreement",
+        segments: [
+            { text: "That sounds perfect. WhatsApp pe invite bhej do please." },
+        ],
+    },
+    {
+        id: "turn-5",
+        speaker: "ai",
+        speakerLabel: "Priya (AI Voice)",
+        timestamp: "00:52",
+        tagLabel: "⚡ 240ms",
+        tagVariant: "latency",
+        segments: [
+            {
+                text: "Main abhi aapke registered number pe WhatsApp confirmation bhej rahi hoon. Dhanyawad Vikram ji, have a great day!",
+            },
+        ],
+    },
+];

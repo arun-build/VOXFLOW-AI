@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #10131b;
+    color: #e0e2ed;
+    overflow-x: hidden;
+  }
+
+  body {
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    min-height: max(884px, 100dvh);
+    background-image:
+      radial-gradient(ellipse 75% 45% at 15% -10%, rgba(97, 139, 255, 0.11), transparent 65%),
+      radial-gradient(ellipse 60% 40% at 90% 5%, rgba(2, 205, 173, 0.08), transparent 60%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .lux-card {
+    @apply border border-white/[0.07] bg-surface-container-low/90 backdrop-blur-md;
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+      0 14px 36px -12px rgba(0, 0, 0, 0.6);
+  }
+
+  .lux-card-elevated {
+    @apply border border-white/[0.09] bg-surface-container/90 backdrop-blur-xl;
+    box-shadow:
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+      0 18px 42px -12px rgba(0, 0, 0, 0.65);
+  }
+
+  .lux-card-interactive {
+    @apply transition-all duration-300 hover:border-primary/30 hover:-translate-y-0.5;
+  }
+
+  .lux-inset {
+    @apply border border-white/[0.05] bg-surface-container-lowest/90;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
